@@ -28,6 +28,7 @@
     color: #e1624f;
     text-transform: uppercase;
     text-align: justify;
+    margin: 64px 0px 2px 0px;
 
 }
 #subtitle {
@@ -97,21 +98,21 @@ footer{
     height: 700px;
     border-radius: 28px;
     object-fit: cover;
-    margin-top: 44px;
+    margin-top: 20px;
 }
 .card2 img{
     width: 100%;
     height: 600px;
     border-radius: 28px;
     object-fit: cover;
-    margin-top: 44px;
+    margin-top: 30px;
 }
 
 .card1 img{
     width: 100%;
     height: 600px;
     border-radius:28px;
-    margin:48px 0px 28px 0px;
+    margin:30px 0px 28px 0px;
     padding-left: 1px;
     padding-right: 1px;
 
@@ -185,6 +186,7 @@ h1{
 }
 h2{
     font-family: "Open Sans", sans-serif;
+    margin: 2px 0px 8px 0px ;
 }
 
 
