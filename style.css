@@ -2,6 +2,13 @@
     font-family: "Open Sans", sans-serif;
 
 
+
+}
+#destinos{
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    text-align: justify;
+    margin-top: 8px;
 }
 
 .headline1{
@@ -10,8 +17,11 @@
     font-weight: bold;
     color: #e1624f;
     text-transform: uppercase;
+    font-family: "Open Sans", sans-serif;
+    margin: 1px;
 }
 .headline2{
+    font-family: "Open Sans", sans-serif;
     font-size: 16px;
     line-height: 22px;
     font-weight: bold;
@@ -26,12 +36,13 @@
     margin-top: 24px;
     line-height: 22px;
     text-align: center;
+    font-family: "Open Sans";
 }
-#titlelist p{
+#titlelist destinos{
     font-size: 16px;
     font-weight: normal;
-    text-align: center;
-
+    text-align: justify;
+    font-family: "Open Sans";
 }
 #container{
     background-color: rgb(255, 255, 255);
@@ -69,11 +80,16 @@ footer{
     text-align: center;
     padding: auto;
     margin: auto;
-    margin-top: 50px;
+    margin: 50px;
+    font-family: "Alice", serif;
+    font-style: normal;
+    font-weight: 400;
 }
 
 .description2{
     margin-top: 30px;
+    text-align: justify;
+    font-family: "Open Sans";
 }
 
 .card3 img{
@@ -101,9 +117,74 @@ footer{
 
     
 }
+.card1 p{
+    font-family: "Open Sans", sans-serif;
+    text-align: justify;
+    font-size: 16px;
+}
+.card2 p{
+     font-family: "Open Sans", sans-serif;
+    text-align: justify;
+    font-size: 16px;
+}
+.card3 p{
+     font-family: "Open Sans", sans-serif;
+    text-align: justify;
+    font-size: 16px;
+}
 ul{
 list-style-type: none;
-margin: 48px 0px 28px 0px;
+margin: 10px 0px 28px 0px;
 padding: 2px;
 }
+.historia1{
+    margin: 1px 2px 2px 2px;
+    color: #0C51A7;
+    font-weight: bold;
+
+}
+.historia2{
+    margin: 1px 2px 2px 2px;
+    color: #0C51A7;
+    font-weight: bold;
+}
+.bom1{
+    margin: 2px;
+    font-weight: bold;
+}
+.bom2{
+    margin: 2px;
+    font-weight: bold;
+}
+.bom3{
+     margin: 2px;
+    font-weight: bold;
+}
+.item1{
+    margin: 1px;
+    font-weight: bold;
+    color: #591B98;
+
+}
+.item2{
+    margin: 1px;
+    font-weight: bold;
+    color:#E5245E;
+}
+.item3{
+    margin: 1px;
+    font-weight: bold;
+    color: #E95E10;
+}
+h1{
+    font-family: "Open Sans", sans-serif;
+    margin: 0px;
+    padding: 1px;
+    
+
+}
+h2{
+    font-family: "Open Sans", sans-serif;
+}
+
 
