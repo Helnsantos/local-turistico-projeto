@@ -1,0 +1,109 @@
+.root{
+    font-family: "Open Sans", sans-serif;
+
+
+}
+
+.headline1{
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: bold;
+    color: #e1624f;
+    text-transform: uppercase;
+}
+.headline2{
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: bold;
+    color: #e1624f;
+    text-transform: uppercase;
+    text-align: justify;
+
+}
+#subtitle {
+    font-size: 16px;
+    font-style:italic;
+    margin-top: 24px;
+    line-height: 22px;
+    text-align: center;
+}
+#titlelist p{
+    font-size: 16px;
+    font-weight: normal;
+    text-align: center;
+
+}
+#container{
+    background-color: rgb(255, 255, 255);
+    margin: 48px 50px 50px 50px;
+    
+
+}
+img{
+    border-radius:28px;
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    margin-top: 10px;
+}
+#divider{
+    width: 100%;
+    height: 1px;
+    background-color: #d9d9d9
+}
+#divider2{
+    width: 100%;
+    height: 1px;
+    background-color: #d9d9d9;
+    margin-top: 30px;
+    
+}
+footer img{
+    width: 10px;
+    height: 10px;
+    
+
+}
+
+footer{
+    text-align: center;
+    padding: auto;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.description2{
+    margin-top: 30px;
+}
+
+.card3 img{
+    width: 100%;
+    height: 700px;
+    border-radius: 28px;
+    object-fit: cover;
+    margin-top: 44px;
+}
+.card2 img{
+    width: 100%;
+    height: 600px;
+    border-radius: 28px;
+    object-fit: cover;
+    margin-top: 44px;
+}
+
+.card1 img{
+    width: 100%;
+    height: 600px;
+    border-radius:28px;
+    margin:48px 0px 28px 0px;
+    padding-left: 1px;
+    padding-right: 1px;
+
+    
+}
+ul{
+list-style-type: none;
+margin: 48px 0px 28px 0px;
+padding: 2px;
+}
+
